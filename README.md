@@ -1,4 +1,4 @@
-# 🇺🇿 Uzbek Sentiment Analysis — BERT Fine-Tuning
+# Uzbek Sentiment Analysis — BERT Fine-Tuning
 
 <div align="center">
 
